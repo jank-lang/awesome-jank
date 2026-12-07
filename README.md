@@ -15,6 +15,9 @@ A curated list of awesome jank projects. Anything with a ![jank commons](https:/
 ### 3D rendering
 * [r3d-sys](https://github.com/jank-lang/commons/tree/main/r3d-sys) ![jank commons](https://img.shields.io/badge/commons-green) - Raw package for [r3d](https://github.com/Bigfoot71/r3d), the 3D extension for raylib
 
+### Entity component systems
+* [flecs-sys](https://github.com/jank-lang/commons/tree/main/flecs-sys) ![jank commons](https://img.shields.io/badge/commons-green) - Raw package for Flecs
+
 ### Physics engines
 * [box2d-sys](https://github.com/jank-lang/commons/tree/main/box2d-sys) ![jank commons](https://img.shields.io/badge/commons-green) - Raw package for box2d
 * [box3d-sys](https://github.com/jank-lang/commons/tree/main/box3d-sys) ![jank commons](https://img.shields.io/badge/commons-green) - Raw package for box3d
@@ -39,6 +42,9 @@ A curated list of awesome jank projects. Anything with a ![jank commons](https:/
 
 ### Web routing
 * [ruuter](https://git.nmm.ee/asko/ruuter) - A zero-dependency, runtime-agnostic router
+
+### File utilities
+* [magic-sys](https://github.com/jank-lang/commons/tree/main/magic-sys) ![jank commons](https://img.shields.io/badge/commons-green) - Raw package for libmagic
 
 ## Development tooling
 ### jank-build helpers
